@@ -1,0 +1,1 @@
+{"lib": "ENIB", "name": "pid_INT16", "ip": 1, "op": 1, "stin": 0, "stout": 0, "icon": "pid_INT16", "params": "pid_INT16_function|Kp:1|Ki:0|Kd:0|fs_div:1", "help": ""}
